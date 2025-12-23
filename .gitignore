@@ -1,15 +1,43 @@
-*.iml
-.gradle
-/local.properties
-/.idea/caches
-/.idea/libraries
-/.idea/modules.xml
-/.idea/workspace.xml
-/.idea/navEditor.xml
-/.idea/assetWizardSettings.xml
-.DS_Store
-/build
-/captures
-.externalNativeBuild
-.cxx
+# Gradle
+.gradle/
+build/
+**/build/
+
+# Local configuration file (sdk path, etc)
 local.properties
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+*.ipr
+*.iws
+/out/
+.cxx/
+.externalNativeBuild/
+captures/
+deploymentTargetDropDown.xml
+render.experimental.xml
+misc.xml
+
+# Build outputs
+*.apk
+*.aab
+output-metadata.json
+
+# Logs / profiling
+*.log
+*.hprof
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Keys (safety)
+*.jks
+*.keystore
+
+# Google services (optional)
+google-services.json
+
+# Kotlin caches
+.kotlin/
